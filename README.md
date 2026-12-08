@@ -48,14 +48,14 @@ Dette starter to tjenester:
 
 Prometheus-metrikker er tilgjengelig på <http://localhost:8181>.
 
-Databasen og API-et er forhåndskonfigurert med brukeren `inndelinger` og API-nøkkelen settes til
-`testkey` lokalt. Disse verdiene ligger i `compose.yaml` og trenger ikke å endres for lokal
-utvikling.
+Databasen og API-et er forhåndskonfigurert med brukeren `inndelinger`. API-nøkkel er deaktivert
+lokalt, slik at endepunktene kan åpnes direkte i nettleseren.
 
 ### Live reload under utvikling
 
 Bruk `--watch` for å bygge api-tjenesten om automatisk når du endrer kode. Compose ser etter
-endringer i `processes/`, `pygeoapi-config.yml`, `deploy/`, `pyproject.toml` og `uv.lock`:
+endringer i `processes/`, `providers/`, `templates/`, `pygeoapi-config.yml`, `deploy/`,
+`pyproject.toml` og `uv.lock`:
 
 ```bash
 docker compose up --build --watch

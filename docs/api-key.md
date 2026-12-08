@@ -36,5 +36,6 @@ curl -H 'X-API-Key: din-nøkkel-her' \
 
 API-nøkkelen lagres i Google Secret Manager som `ogc-api-key` og mountes som env `OGC_API_KEY` via `smia-ogc-api-db-secret` i k8s.
 
+- **Lokalt**: `OGC_API_REQUIRE_KEY=false` i Compose → auth deaktivert
 - **Prod**: Nøkkel satt i GSM → auth aktivert
 - **Dev**: Nøkkel satt i GSM → auth aktivert
