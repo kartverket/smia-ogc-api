@@ -29,8 +29,10 @@ WORKDIR /app
 
 COPY --from=builder /app/.venv /app/.venv
 COPY processes/ /app/processes/
+COPY providers/ /app/providers/
 COPY deploy/ /app/deploy/
 COPY styles/ /app/styles/
+COPY templates/ /app/templates/
 COPY pygeoapi-config.yml /app/pygeoapi-config.yml
 
 ENV PATH="/app/.venv/bin:$PATH" \

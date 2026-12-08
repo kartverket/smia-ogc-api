@@ -30,7 +30,7 @@ services:
       INNDELINGER_DB_PASSWORD: inndelinger
       DB_SCHEMA: inndelinger
       PYGEOAPI_URL: http://localhost:5000
-      OGC_API_KEY: testkey
+      OGC_API_REQUIRE_KEY: "false"
       MATRIKKELEN_USERNAME: ${MATRIKKELEN_USERNAME:-}
       MATRIKKELEN_PASSWORD: ${MATRIKKELEN_PASSWORD:-}
       MATRIKKELEN_WELLKNOWN_URL: ${MATRIKKELEN_WELLKNOWN_URL:-}
@@ -42,6 +42,10 @@ services:
       watch:
         - action: rebuild
           path: ./processes
+        - action: rebuild
+          path: ./providers
+        - action: rebuild
+          path: ./templates
         - action: rebuild
           path: ./pygeoapi-config.yml
         - action: rebuild
