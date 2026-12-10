@@ -3,7 +3,7 @@
 FROM ghcr.io/astral-sh/uv:0.13.13@sha256:b22461f453ec935bce4a4c3f81f6a0b108868936a28d19ba268187a561bb27af AS uv
 
 # ---------- Byggesteg ----------
-FROM dhi.io/python:3.12-dev@sha256:696f343916948987f54df49ca17540090e455018d0f66a7d7f0d3fbcfeccf6c7 AS builder
+FROM dhi.io/python:3.12-dev@sha256:6ca2cc108f0267710781cc1aa5614a60a7be45c8afc88f329677cabd0bda1f74 AS builder
 
 USER root
 
@@ -23,7 +23,7 @@ RUN --mount=type=cache,target=/tmp/uv-cache \
     uv sync --locked --no-dev --no-install-project
 
 # ---------- Runtime-steg ----------
-FROM dhi.io/python:3.12@sha256:f15f781e36b500ea418b45873c1b93327b3adbea5b3e38abbe3987c9fd75ec27 AS runtime
+FROM dhi.io/python:3.12@sha256:6f6305ba860ed87881a4c101a084e4959a73107591b1f2b2f3d711086855c491 AS runtime
 
 WORKDIR /app
 
