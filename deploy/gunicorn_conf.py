@@ -15,6 +15,8 @@ limit_request_body = int(os.environ.get("MAX_REQUEST_BODY_BYTES", str(512 * 1024
 accesslog = "-"
 errorlog = "-"
 
+control_socket_disable = True
+
 
 class HealthCheckFilter(logging.Filter):
     def __init__(self, paths=("/health",)):
