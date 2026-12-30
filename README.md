@@ -48,6 +48,9 @@ Dette starter to tjenester:
 
 Prometheus-metrikker er tilgjengelig på <http://localhost:8181>.
 
+Som på SKIP kjører `api` med skrivebeskyttet rotfilsystem, og bare `/tmp` er skrivbar. Skriver
+appen til andre steder, feiler det derfor lokalt og ikke først i prod.
+
 Databasen og API-et er forhåndskonfigurert med brukeren `inndelinger`. API-nøkkel er deaktivert
 lokalt, slik at endepunktene kan åpnes direkte i nettleseren.
 
